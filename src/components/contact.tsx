@@ -1,9 +1,9 @@
 "use client";
 
-import { Github, Mail, FileDown } from "lucide-react";
+import { Github, Linkedin, Mail } from "lucide-react";
 import { Reveal } from "@/components/reveal";
 import { SectionHeading } from "@/components/section-heading";
-import { personal, personalText } from "@/data/content";
+import { personal } from "@/data/content";
 import { translations } from "@/data/translations";
 import { useLanguage } from "@/lib/language-context";
 
@@ -13,9 +13,9 @@ export function Contact() {
 
   return (
     <section id="contact">
-      <div className="mx-auto max-w-5xl px-6 py-24">
+      <div className="mx-auto max-w-5xl xl:max-w-6xl 2xl:max-w-[84rem] px-6 py-24">
         <Reveal>
-          <SectionHeading index="05" title={translations.sectionTitles.contact[lang]} />
+          <SectionHeading index="06" title={translations.sectionTitles.contact[lang]} />
         </Reveal>
 
         <Reveal delay={0.1}>
@@ -24,7 +24,7 @@ export function Contact() {
               {t.heading[lang]}
             </h3>
             <p className="mx-auto mt-3 max-w-md text-balance text-muted-foreground">
-              {personalText.availability[lang]}. {t.body[lang]}
+              {t.body[lang]}
             </p>
 
             <div className="mt-8 flex flex-wrap justify-center gap-4">
@@ -45,13 +45,13 @@ export function Contact() {
                 GitHub
               </a>
               <a
-                href={personal.resumeUrl}
+                href={personal.linkedin}
                 target="_blank"
                 rel="noreferrer"
                 className="flex items-center gap-2 rounded-lg border border-border px-5 py-2.5 text-sm font-medium text-foreground transition-colors hover:border-accent hover:text-accent"
               >
-                <FileDown size={14} />
-                {t.resume[lang]}
+                <Linkedin size={14} />
+                LinkedIn
               </a>
             </div>
           </div>

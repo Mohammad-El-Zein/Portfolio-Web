@@ -1,6 +1,7 @@
 export const translations = {
   nav: {
     about: { de: "Über mich", en: "About" },
+    startup: { de: "Startup", en: "Startup" },
     experience: { de: "Erfahrung", en: "Experience" },
     projects: { de: "Projekte", en: "Projects" },
     skills: { de: "Fähigkeiten", en: "Skills" },
@@ -8,8 +9,8 @@ export const translations = {
   },
   hero: {
     introLead: {
-      de: "Informatik-Masterstudent an der TU Dortmund mit Fokus auf",
-      en: "Computer science master's student at TU Dortmund focused on",
+      de: "Software Engineer, Gründer eines jungen Startups und Informatik-Masterstudent an der TU Dortmund. Ich baue Produkte mit Fokus auf",
+      en: "Software engineer, founder of a young startup and computer science master's student at TU Dortmund. I build products with a focus on",
     },
     introItems: {
       de: ["Software Engineering", "DevOps", "KI-Systeme"],
@@ -18,11 +19,12 @@ export const translations = {
     introJoiner: { de: "und", en: "and" },
     viewProjects: { de: "Projekte ansehen", en: "View Projects" },
     contact: { de: "Kontakt", en: "Contact" },
-    resume: { de: "Lebenslauf", en: "Resume" },
+    startup: { de: "Mein Startup", en: "My Startup" },
     moreInfo: { de: "Mehr erfahren", en: "Learn more" },
   },
   sectionTitles: {
     about: { de: "Über mich", en: "About" },
+    startup: { de: "Mein Startup", en: "My Startup" },
     experience: { de: "Erfahrung", en: "Experience" },
     projects: { de: "Projekte", en: "Projects" },
     skills: { de: "Fähigkeiten", en: "Skills" },
@@ -34,8 +36,8 @@ export const translations = {
       en: "I completed my bachelor's degree in computer science at TU Dortmund within the standard program duration and am now pursuing my master's there. Alongside my studies, I work as a working student at Wilo SE in Software Product Architecture & Platform Management. My bachelor's thesis focused on graph-based algorithms for microservice deployments.",
     },
     paragraph2: {
-      de: "Ich habe verschiedene Webanwendungen gebaut — von einer produktiv genutzten Restaurant-Plattform bis zu LifeDash, einem in der Azure Cloud deployten Life Dashboard mit FastAPI, Angular und KI-Features. Ich suche eine Vollzeitstelle als Software Engineer, DevOps oder AI Engineer.",
-      en: "I've built a variety of web applications — from a restaurant platform used in production to LifeDash, a personal life dashboard deployed on Azure with FastAPI, Angular and AI features. I'm looking for a full-time position as a Software Engineer, DevOps, or AI Engineer.",
+      de: "Ich habe verschiedene Webanwendungen gebaut — von einer produktiv genutzten Restaurant-Plattform bis zu LifeDash, einem in der Azure Cloud deployten Life Dashboard mit FastAPI, Angular und KI-Features. 2026 habe ich mit Bytelyn Technologies mein eigenes junges Startup gegründet: Wir bringen kleine lokale Betriebe mit Website, Online-Bestellung, Terminbuchung und KI digital nach vorne. Dort verbinde ich Technik mit Produktdenken, Kundengesprächen und Unternehmertum.",
+      en: "I've built a variety of web applications — from a restaurant platform used in production to LifeDash, a personal life dashboard deployed on Azure with FastAPI, Angular and AI features. In 2026 I founded my own young startup, Bytelyn Technologies: we help small local businesses go digital with websites, online ordering, appointment booking and AI. It's where I combine engineering with product thinking, client conversations and entrepreneurship.",
     },
     educationHeading: { de: "Ausbildung", en: "Education" },
     certificationsHeading: { de: "Zertifizierungen", en: "Certifications" },
@@ -86,7 +88,7 @@ export const translations = {
             paragraphs: [
               "Im September 2026 habe ich mein Bachelorstudium in Regelstudienzeit abgeschlossen — mit einer Abschlussarbeit über graphbasierte Algorithmen zur Bestimmung von Deployment-Reihenfolgen in Microservice-Architekturen. Seit Oktober 2026 studiere ich im Master Informatik an der TU Dortmund.",
               "Parallel habe ich weiter gebaut und gelernt: LifeDash ist mein bisher größtes eigenes Projekt — ein persönliches Life Dashboard mit FastAPI, PostgreSQL und Angular, KI-Features über die Anthropic API und einer vollständigen CI/CD-Pipeline mit GitHub Actions, Docker und Azure Container Apps. Dazu kommen DevOps-Projekte mit Security-Scans, automatisierten Releases und Infrastructure as Code.",
-              "Ich habe die Microsoft Azure AZ-900 Zertifizierung abgeschlossen und bereite mich auf die AZ-104 vor. Jetzt bin ich bereit für den nächsten Schritt als Vollzeit Software Engineer, DevOps Engineer oder AI Engineer.",
+              "Ich habe die Microsoft Azure AZ-900 Zertifizierung abgeschlossen und bereite mich auf die AZ-104 vor. Mein nächster Schritt war ein eigener: Mit Bytelyn Technologies habe ich 2026 ein kleines Startup gegründet, das Restaurants, Cafés und Friseuren Website, Online-Bestellung, Reservierung und KI aus einer Hand bietet. Alles, was ich in Studium, Werkstudentenjob und eigenen Projekten gelernt habe, fließt dort zusammen.",
             ],
           },
         ],
@@ -117,7 +119,7 @@ export const translations = {
             paragraphs: [
               "In September 2026, I completed my Bachelor's degree within the standard program duration, with a thesis on graph-based algorithms for determining deployment order in microservice architectures. Since October 2026, I've been pursuing my Master's in Computer Science at TU Dortmund.",
               "Along the way I kept building and learning: LifeDash is my biggest self-driven project so far — a personal life dashboard with FastAPI, PostgreSQL and Angular, AI features powered by the Anthropic API, and a complete CI/CD pipeline with GitHub Actions, Docker and Azure Container Apps. On top of that come DevOps projects with security scanning, automated releases and infrastructure as code.",
-              "I've completed the Microsoft Azure AZ-900 certification and am preparing for the AZ-104. Now I'm ready for the next step as a full-time Software Engineer, DevOps Engineer, or AI Engineer.",
+              "I've completed the Microsoft Azure AZ-900 certification and am preparing for the AZ-104. My next step was my own: in 2026 I founded Bytelyn Technologies, a small startup that gives restaurants, cafés and barbershops website, online ordering, reservations and AI from a single source. Everything I learned at university, at work and in my own projects comes together there.",
             ],
           },
         ],
@@ -127,6 +129,16 @@ export const translations = {
         en: "I don't come with a perfect résumé. I come with genuine motivation, proven self-initiative, and an unshakeable drive to be better every single day.",
       },
     },
+  },
+  startup: {
+    problemHeading: { de: "Das Problem", en: "The problem" },
+    solutionHeading: { de: "Die Lösung: sechs Bausteine aus einer Hand", en: "The solution: six modules from a single source" },
+    audienceHeading: { de: "Für wen", en: "Who it's for" },
+    roleHeading: { de: "Meine Rolle", en: "My role" },
+    roadmapHeading: { de: "Roadmap", en: "Roadmap" },
+    now: { de: "Jetzt", en: "Now" },
+    demosHeading: { de: "Live-Demos, die ich gebaut habe", en: "Live demos I built" },
+    visit: { de: "Website besuchen", en: "Visit website" },
   },
   experience: {
     location: { de: "Standort", en: "Location" },
@@ -140,10 +152,9 @@ export const translations = {
       en: "Let's talk — I'd love to hear from you.",
     },
     body: {
-      de: "Offen für Junior Software Engineer, Fullstack Entwickler, DevOps und AI Engineer Positionen in Dortmund, NRW, Deutschland, Hybride und remote.",
-      en: "Open to Junior Software Engineer, Fullstack Developer, DevOps, and AI Engineer roles in Dortmund, NRW, Germany, hybrid and remote.",
+      de: "Ob Projekt, Zusammenarbeit, eine Frage zu Bytelyn Technologies oder einfach ein Austausch über Software, DevOps und KI: Schreib mir gern.",
+      en: "Whether it's a project, a collaboration, a question about Bytelyn Technologies or just a chat about software, DevOps and AI: feel free to reach out.",
     },
-    resume: { de: "Lebenslauf", en: "Resume" },
   },
   footer: {
     builtWith: { de: "Erstellt mit Next.js & Tailwind CSS", en: "Built with Next.js & Tailwind CSS" },

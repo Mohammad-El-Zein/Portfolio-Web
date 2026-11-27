@@ -12,9 +12,9 @@ export function Skills() {
 
   return (
     <section id="skills" className="border-b border-border bg-surface-muted/40">
-      <div className="mx-auto max-w-5xl px-6 py-24">
+      <div className="mx-auto max-w-5xl xl:max-w-6xl 2xl:max-w-[84rem] px-6 py-24">
         <Reveal>
-          <SectionHeading index="04" title={translations.sectionTitles.skills[lang]} />
+          <SectionHeading index="05" title={translations.sectionTitles.skills[lang]} />
         </Reveal>
 
         <div className="grid gap-6 sm:grid-cols-3">

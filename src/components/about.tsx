@@ -16,7 +16,7 @@ export function About() {
 
   return (
     <section id="about" className="border-b border-border">
-      <div className="mx-auto max-w-5xl px-6 py-24">
+      <div className="mx-auto max-w-5xl xl:max-w-6xl 2xl:max-w-[84rem] px-6 py-24">
         <Reveal>
           <SectionHeading index="01" title={translations.sectionTitles.about[lang]} />
         </Reveal>

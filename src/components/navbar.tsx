@@ -7,7 +7,7 @@ import { LanguageToggle } from "@/components/language-toggle";
 import { useLanguage } from "@/lib/language-context";
 import { translations } from "@/data/translations";
 
-const sectionIds = ["top", "about", "experience", "projects", "skills", "contact"];
+const sectionIds = ["top", "about", "startup", "experience", "projects", "skills", "contact"];
 
 export function Navbar() {
   const [open, setOpen] = useState(false);
@@ -16,6 +16,7 @@ export function Navbar() {
 
   const links = [
     { id: "about", label: translations.nav.about[lang] },
+    { id: "startup", label: translations.nav.startup[lang] },
     { id: "experience", label: translations.nav.experience[lang] },
     { id: "projects", label: translations.nav.projects[lang] },
     { id: "skills", label: translations.nav.skills[lang] },
@@ -46,13 +47,13 @@ export function Navbar() {
 
   return (
     <header className="sticky top-0 z-50 border-b border-border bg-background/80 backdrop-blur-md">
-      <nav className="mx-auto flex max-w-5xl items-center justify-between px-6 py-4">
+      <nav className="mx-auto flex max-w-5xl xl:max-w-6xl 2xl:max-w-[84rem] items-center justify-between px-6 py-4">
         <a href="#top" className="flex items-baseline gap-1.5 text-base transition-opacity hover:opacity-80">
           <span className="font-medium text-foreground">Mohammad</span>
           <span className="font-bold text-accent">El Zein</span>
         </a>
 
-        <div className="hidden items-center gap-8 md:flex">
+        <div className="hidden items-center gap-8 lg:flex">
           {links.map((link) => {
             const isActive = active === `#${link.id}`;
             return (
@@ -74,7 +75,7 @@ export function Navbar() {
           <ThemeToggle />
         </div>
 
-        <div className="flex items-center gap-3 md:hidden">
+        <div className="flex items-center gap-3 lg:hidden">
           <LanguageToggle />
           <ThemeToggle />
           <button
@@ -89,7 +90,7 @@ export function Navbar() {
       </nav>
 
       {open && (
-        <div className="border-t border-border bg-background px-6 py-4 md:hidden">
+        <div className="border-t border-border bg-background px-6 py-4 lg:hidden">
           <div className="flex flex-col gap-4">
             {links.map((link) => {
               const isActive = active === `#${link.id}`;

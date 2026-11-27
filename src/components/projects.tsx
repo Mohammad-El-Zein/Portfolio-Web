@@ -16,9 +16,9 @@ export function Projects() {
 
   return (
     <section id="projects" className="border-b border-border">
-      <div className="mx-auto max-w-5xl px-6 py-24">
+      <div className="mx-auto max-w-5xl xl:max-w-6xl 2xl:max-w-[84rem] px-6 py-24">
         <Reveal>
-          <SectionHeading index="03" title={translations.sectionTitles.projects[lang]} />
+          <SectionHeading index="04" title={translations.sectionTitles.projects[lang]} />
         </Reveal>
 
         <div className="space-y-8">
@@ -30,7 +30,7 @@ export function Projects() {
           ))}
         </div>
 
-        <div className="mt-8 grid gap-6 md:grid-cols-2 lg:grid-cols-3">
+        <div className="mt-8 grid gap-6 md:grid-cols-2">
           {others.map((project, i) => (
             <Reveal key={project.title.de} delay={i * 0.08} className="h-full">
               <TiltCard className="group flex h-full flex-col rounded-xl border border-border bg-surface p-6 transition-[border-color,box-shadow] duration-300 ease-out hover:border-accent hover:shadow-[0_20px_50px_-15px_var(--accent-soft)]">
@@ -63,7 +63,7 @@ function FeaturedCard({ project, reversed = false }: { project: Project; reverse
         <div className={cn("flex flex-col", reversed && "lg:order-2")}>
           <span className="font-mono-accent mb-3 inline-flex w-fit items-center gap-1.5 rounded-full border border-accent/40 bg-accent-soft px-3 py-1 text-xs text-accent">
             <Star size={12} className="fill-current" />
-            {translations.projects.featured[lang]}
+            {project.label?.[lang] ?? translations.projects.featured[lang]}
           </span>
           <ProjectBody project={project} large />
         </div>

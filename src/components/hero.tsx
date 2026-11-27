@@ -2,7 +2,7 @@
 
 import Image from "next/image";
 import { motion } from "framer-motion";
-import { ArrowDown, FileDown, Github, Linkedin, Mail, MapPin } from "lucide-react";
+import { ArrowDown, Github, Linkedin, Mail, MapPin, Rocket } from "lucide-react";
 import { personal, personalText } from "@/data/content";
 import { translations } from "@/data/translations";
 import { useLanguage } from "@/lib/language-context";
@@ -26,17 +26,18 @@ export function Hero() {
       onMouseMove={handleMouseMove}
       className="hero-spotlight relative overflow-hidden border-b border-border"
     >
-      <div className="mx-auto flex min-h-[88vh] max-w-5xl flex-col-reverse items-center justify-center gap-12 px-6 py-24 md:flex-row md:justify-between">
+      <div className="mx-auto flex min-h-[88vh] max-w-5xl xl:max-w-6xl 2xl:max-w-[84rem] flex-col-reverse items-center justify-center gap-12 px-6 py-24 md:flex-row md:justify-between">
         <div className="flex max-w-2xl flex-col md:flex-1">
-          <motion.p
+          <motion.a
+            href="#startup"
             initial={{ opacity: 0, y: 12 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.5 }}
-            className="font-mono-accent mb-4 flex items-center gap-2 text-sm text-accent"
+            className="mb-5 inline-flex w-fit items-center gap-2 rounded-full border border-accent/40 bg-accent-soft px-3 py-1.5 text-xs font-medium text-accent transition-colors hover:border-accent sm:text-sm"
           >
-            <span className="h-2 w-2 rounded-full bg-accent" />
-            {personalText.availability[lang]}
-          </motion.p>
+            <Rocket size={14} />
+            {personal.company.role} · {personal.company.name}
+          </motion.a>
 
           <motion.h1
             initial={{ opacity: 0, y: 16 }}
@@ -96,13 +97,11 @@ export function Hero() {
               {t.viewProjects[lang]}
             </a>
             <a
-              href={personal.resumeUrl}
-              target="_blank"
-              rel="noreferrer"
+              href="#startup"
               className="flex items-center gap-2 rounded-lg border border-accent/60 px-5 py-2.5 text-sm font-medium text-accent transition-colors hover:bg-accent-soft"
             >
-              <FileDown size={14} />
-              {t.resume[lang]}
+              <Rocket size={14} />
+              {t.startup[lang]}
             </a>
             <a
               href={`mailto:${personal.email}`}

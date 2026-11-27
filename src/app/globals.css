@@ -46,6 +46,25 @@ html {
   scroll-behavior: smooth;
 }
 
+/* Large monitors: scale the whole layout (all sizes are rem-based) so it doesn't look tiny. */
+@media (min-width: 1536px) {
+  html {
+    font-size: 17px;
+  }
+}
+
+@media (min-width: 1800px) {
+  html {
+    font-size: 18px;
+  }
+}
+
+@media (min-width: 2400px) {
+  html {
+    font-size: 20px;
+  }
+}
+
 body {
   background: var(--background);
   color: var(--foreground);
@@ -214,8 +233,8 @@ body {
 
 .photo-frame {
   position: relative;
-  width: clamp(220px, 28vw, 320px);
-  height: clamp(220px, 28vw, 320px);
+  width: clamp(220px, 28vw, 20rem);
+  height: clamp(220px, 28vw, 20rem);
   display: flex;
   align-items: center;
   justify-content: center;

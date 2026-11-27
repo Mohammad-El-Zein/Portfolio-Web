@@ -1,7 +1,7 @@
 "use client";
 
 import { useRef } from "react";
-import { Briefcase, Building2, GraduationCap, type LucideIcon } from "lucide-react";
+import { Briefcase, Building2, GraduationCap, Rocket, type LucideIcon } from "lucide-react";
 import { motion, useScroll, useSpring } from "framer-motion";
 import { Reveal } from "@/components/reveal";
 import { SectionHeading } from "@/components/section-heading";
@@ -14,6 +14,7 @@ const typeIcon: Record<ExperienceType, LucideIcon> = {
   job: Briefcase,
   education: GraduationCap,
   internship: Building2,
+  company: Rocket,
 };
 
 export function Experience() {
@@ -29,9 +30,9 @@ export function Experience() {
 
   return (
     <section id="experience" className="border-b border-border bg-surface-muted/40">
-      <div className="mx-auto max-w-5xl px-6 py-24">
+      <div className="mx-auto max-w-5xl xl:max-w-6xl 2xl:max-w-[84rem] px-6 py-24">
         <Reveal>
-          <SectionHeading index="02" title={translations.sectionTitles.experience[lang]} />
+          <SectionHeading index="03" title={translations.sectionTitles.experience[lang]} />
         </Reveal>
 
         <div ref={timelineRef} className="relative space-y-6 pl-8">
@@ -55,7 +56,21 @@ export function Experience() {
                   <div className="flex flex-wrap items-baseline justify-between gap-2">
                     <h3 className="text-lg font-semibold text-foreground">
                       {item.title[lang]}
-                      <span className="text-muted-foreground"> · {item.organization}</span>
+                      <span className="text-muted-foreground">
+                        {" · "}
+                        {item.url ? (
+                          <a
+                            href={item.url}
+                            target="_blank"
+                            rel="noreferrer"
+                            className="underline decoration-accent/40 underline-offset-4 transition-colors hover:text-accent"
+                          >
+                            {item.organization}
+                          </a>
+                        ) : (
+                          item.organization
+                        )}
+                      </span>
                     </h3>
                     <span className="font-mono-accent text-xs text-accent">{item.period[lang]}</span>
                   </div>
