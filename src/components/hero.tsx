@@ -28,21 +28,21 @@ export function Hero() {
         initial={{ opacity: 0, scale: 1.05 }}
         animate={{ opacity: 1, scale: 1 }}
         transition={{ duration: 1.4, ease: "easeOut" }}
-        className="hero-bg-photo pointer-events-none absolute inset-y-0 right-0 -z-10 w-full md:w-[58%]"
+        className="hero-bg-photo pointer-events-none absolute inset-y-0 right-0 -z-10 w-full"
       >
         <Image
           src={`${BASE_PATH}/images/hero-bg.jpg`}
           alt=""
           fill
           priority
-          sizes="(min-width: 768px) 58vw, 100vw"
+          sizes="(min-width: 1024px) 65vw, 100vw"
           className="object-cover object-[60%_30%]"
         />
-        <div className="absolute inset-0 bg-black/55 md:bg-black/10" />
+        <div className="absolute inset-0 bg-black/55 lg:bg-black/10" />
       </motion.div>
 
-      <div className="mx-auto flex min-h-[88svh] max-w-5xl xl:max-w-6xl 2xl:max-w-[84rem] flex-col justify-center px-6 pb-16 pt-28">
-        <div className="max-w-2xl">
+      <div className="mx-auto flex min-h-[100svh] max-w-5xl xl:max-w-6xl 2xl:max-w-[84rem] flex-col justify-center px-6 pb-16 pt-28">
+        <div className="max-w-xl">
           <motion.a
             href="#startup"
             {...fadeUp(0)}
@@ -65,7 +65,7 @@ export function Hero() {
 
           <motion.p
             {...fadeUp(0.2)}
-            className="mt-4 max-w-2xl text-balance text-lg text-foreground/80 sm:text-xl"
+            className="mt-4 text-balance text-lg text-foreground/80 sm:text-xl"
           >
             {t.introLead[lang]}{" "}
             {t.introItems[lang].map((item, i) => (

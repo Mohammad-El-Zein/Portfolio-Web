@@ -334,23 +334,38 @@ html:not(.dark) .hero-theme {
 
 /* ---------- Hero background photo ---------- */
 
-/* Fade the photo into the black hero background (no hard edges). */
+/* Fade the photo into the hero background (no hard edges).
+   Below 1024px the photo is a full, darkened background behind the text. */
 .hero-bg-photo {
   -webkit-mask-image: linear-gradient(to bottom, black 60%, transparent 100%);
   mask-image: linear-gradient(to bottom, black 60%, transparent 100%);
 }
 
-@media (min-width: 768px) {
+/* From 1024px the photo sits to the right of the text column:
+   it starts where the 36rem text column ends (minus a faded overlap),
+   and is capped relative to the viewport height so it is never over-zoomed. */
+@media (min-width: 1024px) {
   .hero-bg-photo {
+    --hero-container: 64rem;
+    --hero-text-end: calc(max(0px, (100vw - var(--hero-container)) / 2) + 1.5rem + 36rem);
+    width: min(calc(100% - var(--hero-text-end) + 10rem), calc(100svh * 1.15));
     -webkit-mask-image:
-      linear-gradient(to right, transparent 0%, black 40%),
+      linear-gradient(to right, transparent 0%, black 35%),
       linear-gradient(to bottom, black 80%, transparent 100%);
     -webkit-mask-composite: source-in;
     mask-image:
-      linear-gradient(to right, transparent 0%, black 40%),
+      linear-gradient(to right, transparent 0%, black 35%),
       linear-gradient(to bottom, black 80%, transparent 100%);
     mask-composite: intersect;
   }
+}
+
+@media (min-width: 1280px) {
+  .hero-bg-photo { --hero-container: 72rem; }
+}
+
+@media (min-width: 1536px) {
+  .hero-bg-photo { --hero-container: 84rem; }
 }
 
 /* ---------- Hero cursor spotlight ---------- */
