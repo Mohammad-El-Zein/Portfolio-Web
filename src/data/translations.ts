@@ -43,6 +43,16 @@ export const translations = {
     certificationsHeading: { de: "Zertifizierungen", en: "Certifications" },
     bachelorThesisLabel: { de: "Bachelorarbeit:", en: "Bachelor's thesis:" },
     readMore: { de: "Mehr lesen", en: "Read More" },
+    whoIAm: { de: "Wer ich bin", en: "Who I am" },
+    lead: {
+      de: "Ich verbinde Software Engineering, Cloud und KI – und baue daraus Produkte, die echten Betrieben helfen.",
+      en: "I combine software engineering, cloud and AI – and turn them into products that help real businesses.",
+    },
+    founderLabel: { de: "Mein Startup", en: "My startup" },
+    founderSince: { de: "Founder & CEO · seit 2026", en: "Founder & CEO · since 2026" },
+    visitWebsite: { de: "Website besuchen", en: "Visit website" },
+    learnMoreStartup: { de: "Mehr zum Startup", en: "More about the startup" },
+    languagesHeading: { de: "Sprachen", en: "Languages" },
     close: { de: "Schließen", en: "Close" },
     backHome: { de: "Zurück zur Startseite", en: "Back to Home" },
     story: {

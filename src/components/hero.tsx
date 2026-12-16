@@ -2,92 +2,79 @@
 
 import Image from "next/image";
 import { motion } from "framer-motion";
-import { ArrowDown, Github, Linkedin, Mail, MapPin, Rocket } from "lucide-react";
+import { ArrowDown, ArrowRight, Github, Linkedin, Mail, MapPin, Rocket } from "lucide-react";
 import { personal, personalText } from "@/data/content";
 import { translations } from "@/data/translations";
 import { useLanguage } from "@/lib/language-context";
 import { BASE_PATH } from "@/lib/base-path";
 import { TypingTitles } from "@/components/typing-titles";
 
+const fadeUp = (delay: number) => ({
+  initial: { opacity: 0, y: 18 },
+  animate: { opacity: 1, y: 0 },
+  transition: { duration: 0.6, delay },
+});
+
 export function Hero() {
   const { lang } = useLanguage();
   const t = translations.hero;
-
-  // Soft spotlight that follows the cursor; positioned via CSS variables to avoid re-renders.
-  function handleMouseMove(e: React.MouseEvent<HTMLElement>) {
-    const rect = e.currentTarget.getBoundingClientRect();
-    e.currentTarget.style.setProperty("--spot-x", `${e.clientX - rect.left}px`);
-    e.currentTarget.style.setProperty("--spot-y", `${e.clientY - rect.top}px`);
-  }
+  const [firstName, ...rest] = personal.name.split(" ");
+  const lastName = rest.join(" ");
 
   return (
-    <section
-      id="top"
-      onMouseMove={handleMouseMove}
-      className="hero-spotlight relative overflow-hidden border-b border-border"
-    >
-      {/* Full-bleed background photo on the right, fading into the page background */}
+    // Always dark, solid black: the animated site background only shows on the other sections.
+    <section id="top" className="dark relative isolate overflow-hidden bg-[#070605] text-foreground">
+      {/* Photo covering the right side, fading into black on the left */}
       <motion.div
         aria-hidden
-        initial={{ opacity: 0, scale: 1.04 }}
+        initial={{ opacity: 0, scale: 1.05 }}
         animate={{ opacity: 1, scale: 1 }}
-        transition={{ duration: 1.2, ease: "easeOut" }}
-        style={{ position: "absolute" }}
-        className="hero-bg-photo pointer-events-none inset-y-0 right-0 w-full md:w-[62%]"
+        transition={{ duration: 1.4, ease: "easeOut" }}
+        className="hero-bg-photo pointer-events-none absolute inset-y-0 right-0 -z-10 w-full md:w-[68%]"
       >
         <Image
           src={`${BASE_PATH}/images/hero-bg.jpg`}
           alt=""
           fill
           priority
-          sizes="(min-width: 768px) 62vw, 100vw"
-          className="object-cover object-[60%_30%]"
+          sizes="(min-width: 768px) 68vw, 100vw"
+          className="object-cover object-[62%_28%]"
         />
-        {/* Darkening veil for text contrast on small screens */}
-        <div className="absolute inset-0 bg-background/60 md:bg-background/10" />
+        <div className="absolute inset-0 bg-black/55 md:bg-black/10" />
       </motion.div>
 
-      <div className="mx-auto flex min-h-[88vh] max-w-5xl xl:max-w-6xl 2xl:max-w-[84rem] flex-col justify-center gap-12 px-6 py-24">
-        <div className="flex max-w-2xl flex-col md:flex-1">
+      <div className="mx-auto flex min-h-[100svh] max-w-5xl xl:max-w-6xl 2xl:max-w-[84rem] flex-col justify-center px-6 pb-20 pt-32">
+        <div className="max-w-2xl">
           <motion.a
             href="#startup"
-            initial={{ opacity: 0, y: 12 }}
-            animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.5 }}
-            className="mb-5 inline-flex w-fit items-center gap-2 rounded-full border border-accent/40 bg-accent-soft px-3 py-1.5 text-xs font-medium text-accent transition-colors hover:border-accent sm:text-sm"
+            {...fadeUp(0)}
+            className="mb-6 inline-flex items-center gap-3 text-xs font-semibold uppercase tracking-[0.25em] text-accent transition-opacity hover:opacity-80 sm:text-sm"
           >
-            <Rocket size={14} />
+            <span className="h-px w-10 bg-accent" />
             {personal.company.role} · {personal.company.name}
           </motion.a>
 
           <motion.h1
-            initial={{ opacity: 0, y: 16 }}
-            animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.6, delay: 0.1 }}
-            className="text-balance text-4xl font-bold tracking-tight sm:text-6xl"
+            {...fadeUp(0.1)}
+            className="text-5xl font-extrabold leading-[0.95] tracking-tight sm:text-7xl lg:text-8xl"
           >
-            {personal.name}
+            {firstName}
+            <br />
+            <span className="text-accent">{lastName}.</span>
           </motion.h1>
 
-          <motion.div
-            initial={{ opacity: 0, y: 16 }}
-            animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.6, delay: 0.15 }}
-            className="mt-3 h-7 text-lg font-medium sm:text-xl"
-          >
+          <motion.div {...fadeUp(0.18)} className="mt-6 h-7 text-lg font-medium sm:text-xl">
             <TypingTitles />
           </motion.div>
 
           <motion.p
-            initial={{ opacity: 0, y: 16 }}
-            animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.6, delay: 0.2 }}
-            className="mt-4 max-w-2xl text-balance text-lg text-muted-foreground sm:text-xl"
+            {...fadeUp(0.24)}
+            className="mt-4 max-w-xl text-balance text-lg text-foreground/80 sm:text-xl"
           >
             {t.introLead[lang]}{" "}
             {t.introItems[lang].map((item, i) => (
               <span key={item}>
-                <span className="text-foreground">{item}</span>
+                <span className="font-medium text-foreground">{item}</span>
                 {i < t.introItems[lang].length - 2 && ", "}
                 {i === t.introItems[lang].length - 2 && ` ${t.introJoiner[lang]} `}
               </span>
@@ -95,51 +82,47 @@ export function Hero() {
             .
           </motion.p>
 
-          <motion.div
-            initial={{ opacity: 0, y: 16 }}
-            animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.6, delay: 0.3 }}
-            className="mt-6 flex items-center gap-2 text-sm text-muted-foreground"
-          >
-            <MapPin size={14} />
-            {personalText.location[lang]}
-          </motion.div>
-
-          <motion.div
-            initial={{ opacity: 0, y: 16 }}
-            animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.6, delay: 0.4 }}
-            className="mt-10 flex flex-wrap items-center gap-4"
-          >
+          <motion.div {...fadeUp(0.32)} className="mt-10 flex flex-wrap items-center gap-4">
             <a
               href="#projects"
-              className="rounded-lg bg-accent px-5 py-2.5 text-sm font-medium text-background transition-opacity hover:opacity-90"
+              className="rounded-full bg-accent px-7 py-3 text-sm font-semibold uppercase tracking-wider text-background transition-opacity hover:opacity-90"
             >
               {t.viewProjects[lang]}
             </a>
             <a
               href="#startup"
-              className="flex items-center gap-2 rounded-lg border border-accent/60 px-5 py-2.5 text-sm font-medium text-accent transition-colors hover:bg-accent-soft"
+              className="flex items-center gap-2 rounded-full border border-foreground/30 bg-black/30 px-6 py-3 text-sm font-semibold text-foreground backdrop-blur-sm transition-colors hover:border-accent hover:text-accent"
             >
-              <Rocket size={14} />
+              <Rocket size={15} />
               {t.startup[lang]}
             </a>
             <a
               href={`mailto:${personal.email}`}
-              className="flex items-center gap-2 rounded-lg border border-border px-5 py-2.5 text-sm font-medium text-foreground transition-colors hover:border-accent hover:text-accent"
+              className="group flex items-center gap-1.5 border-b border-foreground/60 pb-0.5 text-sm font-medium text-foreground transition-colors hover:border-accent hover:text-accent"
             >
               <Mail size={14} />
               {t.contact[lang]}
+              <ArrowRight size={14} className="transition-transform group-hover:translate-x-0.5" />
             </a>
+          </motion.div>
+
+          <motion.div
+            {...fadeUp(0.4)}
+            className="mt-8 flex flex-wrap items-center gap-5 text-sm text-foreground/70"
+          >
+            <span className="flex items-center gap-2">
+              <MapPin size={14} className="text-accent" />
+              {personalText.location[lang]}
+            </span>
             <a
               href={personal.github}
               target="_blank"
               rel="noreferrer"
               aria-label="GitHub"
               title="GitHub"
-              className="flex h-10 w-10 items-center justify-center rounded-lg border border-border text-foreground transition-colors hover:border-accent hover:text-accent"
+              className="transition-colors hover:text-accent"
             >
-              <Github size={16} />
+              <Github size={18} />
             </a>
             <a
               href={personal.linkedin}
@@ -147,24 +130,23 @@ export function Hero() {
               rel="noreferrer"
               aria-label="LinkedIn"
               title="LinkedIn"
-              className="flex h-10 w-10 items-center justify-center rounded-lg border border-border text-foreground transition-colors hover:border-accent hover:text-accent"
+              className="transition-colors hover:text-accent"
             >
-              <Linkedin size={16} />
+              <Linkedin size={18} />
             </a>
           </motion.div>
-
-          <motion.a
-            href="#about"
-            initial={{ opacity: 0 }}
-            animate={{ opacity: 1 }}
-            transition={{ duration: 0.6, delay: 0.8 }}
-            className="mt-16 hidden items-center gap-2 text-sm text-muted-foreground transition-colors hover:text-accent md:flex"
-          >
-            <ArrowDown size={14} className="animate-bounce" />
-            {t.moreInfo[lang]}
-          </motion.a>
         </div>
 
+        <motion.a
+          href="#about"
+          initial={{ opacity: 0 }}
+          animate={{ opacity: 1 }}
+          transition={{ duration: 0.6, delay: 0.9 }}
+          className="absolute bottom-8 left-1/2 hidden -translate-x-1/2 items-center gap-2 text-xs uppercase tracking-[0.2em] text-foreground/60 transition-colors hover:text-accent md:flex"
+        >
+          <ArrowDown size={14} className="animate-bounce" />
+          {t.moreInfo[lang]}
+        </motion.a>
       </div>
     </section>
   );

@@ -13,6 +13,19 @@ export function Navbar() {
   const [open, setOpen] = useState(false);
   const [active, setActive] = useState<string | null>(null);
   const { lang } = useLanguage();
+  // Transparent (and always dark) while the navbar sits over the hero photo.
+  const [overHero, setOverHero] = useState(true);
+
+  useEffect(() => {
+    const onScroll = () => setOverHero(window.scrollY < window.innerHeight - 80);
+    onScroll();
+    window.addEventListener("scroll", onScroll, { passive: true });
+    window.addEventListener("resize", onScroll);
+    return () => {
+      window.removeEventListener("scroll", onScroll);
+      window.removeEventListener("resize", onScroll);
+    };
+  }, []);
 
   const links = [
     { id: "about", label: translations.nav.about[lang] },
@@ -46,7 +59,13 @@ export function Navbar() {
   }, []);
 
   return (
-    <header className="sticky top-0 z-50 border-b border-border bg-background/80 backdrop-blur-md">
+    <header
+      className={`fixed inset-x-0 top-0 z-50 transition-[background-color,border-color,backdrop-filter] duration-300 ${
+        overHero && !open
+          ? "dark bg-transparent"
+          : "border-b border-border bg-background/80 backdrop-blur-md"
+      }`}
+    >
       <nav className="mx-auto flex max-w-5xl xl:max-w-6xl 2xl:max-w-[84rem] items-center justify-between px-6 py-4">
         <a href="#top" className="flex items-baseline gap-1.5 text-base transition-opacity hover:opacity-80">
           <span className="font-medium text-foreground">Mohammad</span>
@@ -61,7 +80,7 @@ export function Navbar() {
                 key={link.id}
                 href={`#${link.id}`}
                 className="relative py-1 text-sm transition-colors"
-                style={{ color: isActive ? "var(--accent)" : "var(--muted-foreground)" }}
+                style={{ color: isActive ? "var(--accent)" : overHero ? "var(--foreground)" : "var(--muted-foreground)" }}
               >
                 {link.label}
                 <span
