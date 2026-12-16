@@ -1,7 +1,8 @@
 "use client";
 
 import { useEffect, useState } from "react";
-import { Menu, X } from "lucide-react";
+import { Command, Menu, X } from "lucide-react";
+import { openCommandPalette } from "@/components/command-palette";
 import { ThemeToggle } from "@/components/theme-toggle";
 import { LanguageToggle } from "@/components/language-toggle";
 import { useLanguage } from "@/lib/language-context";
@@ -92,6 +93,15 @@ export function Navbar() {
           })}
           <LanguageToggle />
           <ThemeToggle />
+          <button
+            type="button"
+            onClick={openCommandPalette}
+            aria-label="Command palette"
+            title="⌘K / Ctrl K"
+            className="flex h-9 items-center gap-1.5 rounded-lg border border-border px-2.5 font-mono-accent text-xs text-muted-foreground transition-colors hover:border-accent hover:text-accent"
+          >
+            <Command size={13} />K
+          </button>
         </div>
 
         <div className="flex items-center gap-3 lg:hidden">

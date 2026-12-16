@@ -19,8 +19,8 @@ export function Skills() {
 
         <div className="grid gap-6 sm:grid-cols-3">
           {skills.map((group, i) => (
-            <Reveal key={group.category.de} delay={i * 0.1}>
-              <div className="rounded-xl border border-border bg-surface p-6">
+            <Reveal key={group.category.de} delay={i * 0.1} className="h-full">
+              <div className="spotlight h-full rounded-xl border border-border bg-surface p-6">
                 <h3 className="font-mono-accent text-sm text-accent">{group.category[lang]}</h3>
                 <motion.div
                   className="mt-4 flex flex-wrap gap-2"

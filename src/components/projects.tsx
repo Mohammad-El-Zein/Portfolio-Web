@@ -33,7 +33,7 @@ export function Projects() {
         <div className="mt-8 grid gap-6 md:grid-cols-2">
           {others.map((project, i) => (
             <Reveal key={project.title.de} delay={i * 0.08} className="h-full">
-              <TiltCard className="group flex h-full flex-col rounded-xl border border-border bg-surface p-6 transition-[border-color,box-shadow] duration-300 ease-out hover:border-accent hover:shadow-[0_20px_50px_-15px_var(--accent-soft)]">
+              <TiltCard className="spotlight group flex h-full flex-col rounded-xl border border-border bg-surface p-6 transition-[border-color,box-shadow] duration-300 ease-out hover:border-accent hover:shadow-[0_20px_50px_-15px_var(--accent-soft)]">
                 <ProjectImage project={project} />
                 <ProjectBody project={project} />
               </TiltCard>
@@ -52,7 +52,7 @@ function FeaturedCard({ project, reversed = false }: { project: Project; reverse
     <div className="featured-border group relative h-full rounded-2xl p-px">
       <div
         className={cn(
-          "relative flex h-full flex-col gap-6 rounded-2xl bg-surface p-6 sm:p-8",
+          "spotlight relative flex h-full flex-col gap-6 rounded-2xl bg-surface p-6 sm:p-8",
           project.image && "lg:grid lg:items-center lg:gap-10",
           project.image &&
             (reversed

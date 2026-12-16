@@ -11,7 +11,7 @@ import { translations } from "@/data/translations";
 import { useLanguage } from "@/lib/language-context";
 import { BASE_PATH } from "@/lib/base-path";
 
-const card = "flex h-full flex-col rounded-2xl border border-border bg-surface p-6";
+const card = "spotlight flex h-full flex-col rounded-2xl border border-border bg-surface p-6";
 
 function CardTitle({ icon, children }: { icon: React.ReactNode; children: React.ReactNode }) {
   return (

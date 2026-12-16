@@ -48,7 +48,7 @@ export function Experience() {
 
             return (
               <Reveal key={item.title.de + item.organization} delay={i * 0.06}>
-                <article className="group relative rounded-xl border border-l-4 border-border bg-surface p-5 transition-all duration-300 ease-out hover:-translate-y-1 hover:border-l-accent hover:shadow-[0_16px_40px_-18px_var(--accent-soft)]">
+                <article className="spotlight group relative rounded-xl border border-l-4 border-border bg-surface p-5 transition-all duration-300 ease-out hover:-translate-y-1 hover:border-l-accent hover:shadow-[0_16px_40px_-18px_var(--accent-soft)]">
                   <span className="absolute -left-[2.95rem] top-6 flex h-6 w-6 items-center justify-center rounded-full border-2 border-accent bg-background text-accent transition-transform duration-300 group-hover:scale-110">
                     <Icon size={12} />
                   </span>
