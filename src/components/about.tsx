@@ -1,11 +1,14 @@
 "use client";
 
+import Image from "next/image";
+import { motion } from "framer-motion";
 import { GraduationCap, Award } from "lucide-react";
 import { useState } from "react";
 import { AboutStoryModal } from "@/components/about-story-modal";
 import { Reveal } from "@/components/reveal";
 import { SectionHeading } from "@/components/section-heading";
-import { certifications, education, languages } from "@/data/content";
+import { certifications, education, languages, personal } from "@/data/content";
+import { BASE_PATH } from "@/lib/base-path";
 import { translations } from "@/data/translations";
 import { useLanguage } from "@/lib/language-context";
 
@@ -23,6 +26,22 @@ export function About() {
 
         <div className="grid gap-12 md:grid-cols-2">
           <Reveal>
+            <motion.div
+              initial={{ opacity: 0, scale: 0.85 }}
+              whileInView={{ opacity: 1, scale: 1 }}
+              viewport={{ once: true, margin: "-80px" }}
+              transition={{ duration: 0.7 }}
+              className="photo-frame mx-auto mb-12 md:mx-0"
+            >
+              <div className="photo-spin-ring" />
+              <div className="photo-spin-ring-outer" />
+              <Image
+                src={`${BASE_PATH}/images/profile-sm.jpg`}
+                alt={personal.name}
+                width={320}
+                height={320}
+              />
+            </motion.div>
             <p className="text-balance leading-relaxed text-muted-foreground">
               {t.paragraph1[lang]}
             </p>

@@ -26,7 +26,28 @@ export function Hero() {
       onMouseMove={handleMouseMove}
       className="hero-spotlight relative overflow-hidden border-b border-border"
     >
-      <div className="mx-auto flex min-h-[88vh] max-w-5xl xl:max-w-6xl 2xl:max-w-[84rem] flex-col-reverse items-center justify-center gap-12 px-6 py-24 md:flex-row md:justify-between">
+      {/* Full-bleed background photo on the right, fading into the page background */}
+      <motion.div
+        aria-hidden
+        initial={{ opacity: 0, scale: 1.04 }}
+        animate={{ opacity: 1, scale: 1 }}
+        transition={{ duration: 1.2, ease: "easeOut" }}
+        style={{ position: "absolute" }}
+        className="hero-bg-photo pointer-events-none inset-y-0 right-0 w-full md:w-[62%]"
+      >
+        <Image
+          src={`${BASE_PATH}/images/hero-bg.jpg`}
+          alt=""
+          fill
+          priority
+          sizes="(min-width: 768px) 62vw, 100vw"
+          className="object-cover object-[60%_30%]"
+        />
+        {/* Darkening veil for text contrast on small screens */}
+        <div className="absolute inset-0 bg-background/60 md:bg-background/10" />
+      </motion.div>
+
+      <div className="mx-auto flex min-h-[88vh] max-w-5xl xl:max-w-6xl 2xl:max-w-[84rem] flex-col justify-center gap-12 px-6 py-24">
         <div className="flex max-w-2xl flex-col md:flex-1">
           <motion.a
             href="#startup"
@@ -144,22 +165,6 @@ export function Hero() {
           </motion.a>
         </div>
 
-        <motion.div
-          initial={{ opacity: 0, scale: 0.85 }}
-          animate={{ opacity: 1, scale: 1 }}
-          transition={{ duration: 0.7, delay: 0.2 }}
-          className="photo-frame"
-        >
-          <div className="photo-spin-ring" />
-          <div className="photo-spin-ring-outer" />
-          <Image
-            src={`${BASE_PATH}/images/profile.jpg`}
-            alt={personal.name}
-            width={320}
-            height={320}
-            priority
-          />
-        </motion.div>
       </div>
     </section>
   );

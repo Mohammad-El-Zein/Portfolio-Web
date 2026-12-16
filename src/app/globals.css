@@ -307,6 +307,27 @@ body {
   }
 }
 
+/* ---------- Hero background photo ---------- */
+
+/* Fade the photo into whatever is behind it (no hard edges against the animated page background). */
+.hero-bg-photo {
+  -webkit-mask-image: linear-gradient(to bottom, black 55%, transparent 100%);
+  mask-image: linear-gradient(to bottom, black 55%, transparent 100%);
+}
+
+@media (min-width: 768px) {
+  .hero-bg-photo {
+    -webkit-mask-image:
+      linear-gradient(to right, transparent 0%, black 45%),
+      linear-gradient(to bottom, transparent 0%, black 12%, black 75%, transparent 100%);
+    -webkit-mask-composite: source-in;
+    mask-image:
+      linear-gradient(to right, transparent 0%, black 45%),
+      linear-gradient(to bottom, transparent 0%, black 12%, black 75%, transparent 100%);
+    mask-composite: intersect;
+  }
+}
+
 /* ---------- Hero cursor spotlight ---------- */
 
 .hero-spotlight::before {
