@@ -1,15 +1,15 @@
 @import "tailwindcss";
 
 :root {
-  --background: #faf8f4;
-  --foreground: #1c1a17;
+  --background: #f3f6fc;
+  --foreground: #0f172a;
   --surface: #ffffff;
-  --surface-muted: #f3efe8;
-  --border: #e7e1d7;
-  --accent: #a16207;
-  --accent-soft: #fbf0d9;
-  --accent-2: #c2410c;
-  --muted-foreground: #5f5a52;
+  --surface-muted: #eaf0fb;
+  --border: #dbe3f1;
+  --accent: #1e4fff;
+  --accent-soft: #e2eaff;
+  --accent-2: #12b5c9;
+  --muted-foreground: #55607a;
 }
 
 .dark {
