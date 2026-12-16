@@ -308,6 +308,11 @@ body {
   }
 }
 
+.photo-frame.about-photo {
+  width: clamp(240px, 30vw, 22rem);
+  height: clamp(240px, 30vw, 22rem);
+}
+
 /* ---------- Hero background photo ---------- */
 
 /* Fade the photo into the black hero background (no hard edges). */
