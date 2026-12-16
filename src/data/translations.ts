@@ -168,10 +168,24 @@ export const translations = {
   },
   highlights: {
     stats: [
-      { value: 200, suffix: "+", label: { de: "automatisierte Tests in LifeDash", en: "automated tests in LifeDash" } },
-      { value: 2000, suffix: "", label: { de: "Services im Benchmark meiner Bachelorarbeit", en: "services benchmarked in my bachelor's thesis" } },
-      { value: 1, suffix: { de: " Jahr", en: " year" }, label: { de: "von null auf Deutsch C1", en: "from zero to German C1" } },
-      { value: 4, suffix: "", label: { de: "Sprachen, die ich spreche", en: "languages I speak" } },
+      {
+        prefix: { de: "", en: "" },
+        value: 3,
+        suffix: { de: "+ Jahre", en: "+ years" },
+        label: { de: "Erfahrung bei Wilo SE, in eigenen Projekten und im Studium", en: "of experience at Wilo SE, in my own projects and at university" },
+      },
+      {
+        prefix: { de: "Mit ", en: "At " },
+        value: 22,
+        suffix: { de: "", en: "" },
+        label: { de: "mein eigenes, offiziell angemeldetes IT-Gewerbe in Deutschland gegründet", en: "I founded my own officially registered IT business in Germany" },
+      },
+      {
+        prefix: { de: "", en: "" },
+        value: 5,
+        suffix: { de: " Jahre", en: " years" },
+        label: { de: "Informatik an der TU Dortmund: 6 Semester Bachelor in Regelstudienzeit + 4 Semester Master", en: "of computer science at TU Dortmund: 6-semester bachelor's within the standard duration + 4-semester master's" },
+      },
     ],
   },
   palette: {

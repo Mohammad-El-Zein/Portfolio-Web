@@ -54,14 +54,18 @@ export function Highlights() {
 
   return (
     <section aria-label="Highlights" className="relative border-b border-border">
-      <div className="mx-auto grid max-w-5xl xl:max-w-6xl 2xl:max-w-[84rem] grid-cols-2 gap-px overflow-hidden px-6 py-16 lg:grid-cols-4">
+      <div className="mx-auto grid max-w-5xl xl:max-w-6xl 2xl:max-w-[84rem] gap-10 px-6 py-20 md:grid-cols-3 md:gap-6">
         {stats.map((s) => (
-          <div key={s.label.de} className="group relative px-2 py-6 text-center lg:px-6">
-            <p className="stat-number text-5xl font-bold tracking-tight sm:text-6xl">
+          <div key={s.label.de} className="relative px-2 text-center md:px-6">
+            <p className="stat-number text-6xl font-bold tracking-tight sm:text-7xl">
+              {s.prefix[lang] && <span className="text-3xl sm:text-4xl">{s.prefix[lang]}</span>}
               <CountUp to={s.value} locale={lang === "de" ? "de-DE" : "en-US"} />
-              {typeof s.suffix === "string" ? s.suffix : s.suffix[lang]}
+              {s.suffix[lang].startsWith("+") && "+"}
+              {s.suffix[lang].replace(/^\+/, "") && (
+                <span className="text-3xl sm:text-4xl">{s.suffix[lang].replace(/^\+/, "")}</span>
+              )}
             </p>
-            <p className="mx-auto mt-3 max-w-[14rem] text-sm text-muted-foreground">{s.label[lang]}</p>
+            <p className="mx-auto mt-4 max-w-[17rem] text-balance text-sm leading-relaxed text-muted-foreground">{s.label[lang]}</p>
           </div>
         ))}
       </div>
