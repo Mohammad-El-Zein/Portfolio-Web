@@ -62,80 +62,118 @@ export const translations = {
       },
       intro: {
         de: [
-          "Ich bin Mohammad, 23 Jahre alt — und meine Reise in die Welt der Softwareentwicklung begann nicht in einem Klassenzimmer. Sie begann mit einer Entscheidung.",
+          "Ich bin Mohammad, 23 Jahre alt, Software Engineer, Informatik-Masterstudent an der TU Dortmund und Gründer von Bytelyn Technologies. Meine Reise in die Welt der Softwareentwicklung begann nicht in einem Klassenzimmer. Sie begann mit einer Entscheidung.",
           "Im Oktober 2022 verließ ich den Libanon und zog nach Deutschland. Nicht weil es einfach war, sondern weil ich ein klares Ziel vor Augen hatte: ein großartiger Software Engineer zu werden. Bevor ich auch nur eine einzige Vorlesung besuchen konnte, verbrachte ich ein volles Jahr damit, Deutsch von Grund auf zu lernen — eigenständig, konsequent, bis zum C1-Niveau. Diese erste Herausforderung hat den Grundstein für alles gelegt, was danach kam: Wenn ich etwas wirklich will, finde ich einen Weg — egal wie lang er ist.",
         ],
         en: [
-          "I'm Mohammad, 23 years old — and my journey into software engineering didn't start in a classroom. It started with a decision.",
+          "I'm Mohammad, 23 years old, a software engineer, computer science master's student at TU Dortmund and founder of Bytelyn Technologies. My journey into software engineering didn't start in a classroom. It started with a decision.",
           "In October 2022, I left Lebanon and moved to Germany. Not because it was easy, but because I had a clear goal: to become a great software engineer. Before I could attend a single lecture, I spent an entire year learning German from scratch — independently, consistently, all the way to C1 level. That first challenge laid the foundation for everything that followed: when I truly want something, I find a way — no matter how long the road is.",
         ],
       },
       sections: {
         de: [
           {
-            heading: "Der Anfang: Studium und Eigenverantwortung",
+            label: "Okt 2023",
+            heading: "Studium und Eigenverantwortung",
             paragraphs: [
-              "Seit Oktober 2023 studiere ich Informatik an der TU Dortmund. Von Beginn an war mir klar, dass ich mein Studium vollständig selbst finanzieren muss. Also fing ich parallel zu meinen Vorlesungen bei der Deutschen Post an zu arbeiten — früh morgens, unter jedem Wetter, unter Zeitdruck. Es war kein glamouröser Start. Aber es hat mir etwas Wichtiges gegeben: die Fähigkeit, Verantwortung zu tragen, zuverlässig zu sein und auch dann weiterzumachen, wenn es unbequem wird.",
-              "Gleichzeitig merkte ich ab dem dritten Semester, dass die Universität mir zwar solide theoretische Grundlagen vermittelt — aber die praktische Tiefe, die ich anstrebte, musste ich mir selbst erarbeiten. Also fing ich an, eigenständig zu lernen: Online-Kurse, YouTube, Dokumentationen, Bücher. Und vor allem: eigene Projekte bauen.",
+              "Im Oktober 2023 begann ich mein Informatikstudium an der TU Dortmund. Von Anfang an war klar: Ich finanziere mein Studium vollständig selbst. Also arbeitete ich parallel zu den Vorlesungen bei der Deutschen Post — früh morgens, bei jedem Wetter, unter Zeitdruck. Kein glamouröser Start, aber er hat mir beigebracht, Verantwortung zu tragen, zuverlässig zu sein und weiterzumachen, wenn es unbequem wird.",
+              "Ab dem dritten Semester merkte ich: Die Uni gibt mir solide Grundlagen, aber die praktische Tiefe, die ich wollte, musste ich mir selbst erarbeiten. Also lernte ich eigenständig — Online-Kurse, Dokumentationen, Bücher — und vor allem: Ich fing an, eigene Projekte zu bauen.",
             ],
           },
           {
-            heading: "Projekte: Lernen durch echtes Bauen",
+            label: "Projekte",
+            heading: "Lernen durch echtes Bauen",
             paragraphs: [
-              "Mein bedeutendstes Selbstprojekt war eine vollständige Full-Stack-Webanwendung — eine Restaurant-Plattform mit React im Frontend, Spring Boot im Backend, MongoDB als Datenbank, Stripe zur sicheren Zahlungsabwicklung und einer KI-Integration zur automatischen Kalorienberechnung von Gerichten. Nicht weil jemand es von mir verlangt hat, sondern weil ich jeden neuen Technologie-Stack, den ich lerne, sofort in einem echten, funktionierenden Produkt anwenden will.",
-              "Danach folgte ein zweimonatiges Vollzeit-Praktikum an der TU Dortmund, bei dem ich gemeinsam mit einem Team zwei vollständige Spiele entwickelt habe: Blokus und Schiebe-Poker. Beide Projekte wurden mit Kotlin und dem BGW-Framework umgesetzt und verfügten über Online-Multiplayer-Funktionalität sowie KI-Gegner. Wir durchliefen den kompletten Software-Entwicklungszyklus — von UML-Diagrammen über Implementierung bis hin zu Tests, Dokumentation und Code-Reviews.",
+              "Mein erstes großes Projekt war Flavorhaus, eine vollständige Restaurant-Plattform mit React, Spring Boot, MongoDB, Stripe-Zahlungen und einer KI, die Kalorien nach Portionsgröße berechnet. Jede neue Technologie, die ich lerne, will ich sofort in einem echten, funktionierenden Produkt einsetzen.",
+              "Im Software-Praktikum der TU Dortmund habe ich im Team zwei komplette Spiele entwickelt — Blokus und Schiebe-Poker — mit Kotlin, Online-Multiplayer und KI-Gegnern, über den ganzen Entwicklungszyklus von UML bis Code-Review. Später kam LifeDash dazu, mein bisher größtes eigenes Projekt: FastAPI, PostgreSQL und Angular, KI-Features über die Anthropic API, über 200 automatisierte Tests und eine CI/CD-Pipeline bis in die Azure Cloud.",
             ],
           },
           {
-            heading: "Wilo SE: Echte Verantwortung in einem globalen Unternehmen",
+            label: "März 2026",
+            heading: "Wilo SE: echte Verantwortung in einem globalen Unternehmen",
             paragraphs: [
-              "Seit März 2026 arbeite ich als Werkstudent bei Wilo SE im Bereich Software Product Architecture & Platform Management. Von meinem ersten Monat an habe ich echte, unternehmensweite Verantwortung übernommen. Ich entwickle JavaScript-Skripte für das Siemens Polarion ALM-System — ein komplexes Tool, das von hunderten von Ingenieuren täglich genutzt wird. Polarion arbeitet intern mit Lucene, Velocity und SQL. Ich entwickle Automatisierungslösungen, die repetitive Prozesse vereinfachen — direkt für alle Nutzer im Unternehmen.",
-              "Meine Kollegen kommen aktiv auf mich zu, beschreiben ihre Anforderungen, und ich entwickle dafür Lösungen, die danach produktiv im gesamten System laufen. Zusätzlich integriere ich KI-Lösungen in bestehende Prozesse und entwickle interaktive Dashboards mit REST-API-Anbindungen. Unser Team ist vollständig international — wir arbeiten täglich mit Kollegen aus Amerika, Europa, dem Nahen Osten und China.",
+              "Seit März 2026 bin ich Werkstudent bei Wilo SE im Bereich Software Product Architecture & Platform Management. Ich entwickle Automatisierungen und Dashboards für das Siemens-Polarion-ALM-System, das Engineering-Teams unternehmensweit nutzen, integriere KI-Funktionen und einen KI-Agenten in interne Prozesse und baue REST-API-Integrationen mit SQL-Anbindung.",
+              "Kolleginnen und Kollegen kommen mit ihren Anforderungen direkt zu mir, und meine Lösungen laufen danach produktiv im System. Unser Team ist international — wir arbeiten täglich mit Kolleginnen und Kollegen in und außerhalb Deutschlands.",
             ],
           },
           {
-            heading: "Bachelor, LifeDash und der nächste Schritt",
+            label: "2026",
+            heading: "Mit 22 mein eigenes Unternehmen: Bytelyn Technologies",
             paragraphs: [
-              "Im September 2026 habe ich mein Bachelorstudium in Regelstudienzeit abgeschlossen — mit einer Abschlussarbeit über graphbasierte Algorithmen zur Bestimmung von Deployment-Reihenfolgen in Microservice-Architekturen. Seit Oktober 2026 studiere ich im Master Informatik an der TU Dortmund.",
-              "Parallel habe ich weiter gebaut und gelernt: LifeDash ist mein bisher größtes eigenes Projekt — ein persönliches Life Dashboard mit FastAPI, PostgreSQL und Angular, KI-Features über die Anthropic API und einer vollständigen CI/CD-Pipeline mit GitHub Actions, Docker und Azure Container Apps. Dazu kommen DevOps-Projekte mit Security-Scans, automatisierten Releases und Infrastructure as Code.",
-              "Ich habe die Microsoft Azure AZ-900 Zertifizierung abgeschlossen und bereite mich auf die AZ-104 vor. Mein nächster Schritt war ein eigener: Mit Bytelyn Technologies habe ich 2026 ein kleines Startup gegründet, das Restaurants, Cafés und Friseuren Website, Online-Bestellung, Reservierung und KI aus einer Hand bietet. Alles, was ich in Studium, Werkstudentenjob und eigenen Projekten gelernt habe, fließt dort zusammen.",
+              "Mit 22 Jahren habe ich mein eigenes, offiziell angemeldetes IT-Gewerbe in Deutschland gegründet: Bytelyn Technologies. Die Idee entstand aus dem, was ich überall gesehen habe — Restaurants, Cafés und Friseure stecken zwischen teuren Agenturen, komplizierten Baukästen und Lieferplattformen mit hohen Provisionen fest.",
+              "Wir bauen für sie Website, Online-Bestellung, Reservierung, digitale Kundenkarte und KI-Assistent aus einer Hand, richten alles ein und betreuen es persönlich auf Deutsch, Englisch und Arabisch. Als Founder & CEO verantworte ich Geschäftsmodell, Produkt und Technik und führe die Kundengespräche selbst. Mit Flavorhaus und dem Barbershop-System gibt es bereits zwei Live-Demos, die ich selbst entwickelt und deployt habe.",
+            ],
+          },
+          {
+            label: "Sept 2026",
+            heading: "Bachelor in Regelstudienzeit — und direkt weiter",
+            paragraphs: [
+              "Im September 2026 habe ich meinen Bachelor in Informatik an der TU Dortmund in Regelstudienzeit abgeschlossen — in 6 Semestern, neben Job, eigenen Projekten und der Gründung. In meiner Bachelorarbeit habe ich einen graphbasierten Algorithmus entwickelt und evaluiert, der automatisch die Deployment-Reihenfolge in Microservice-Architekturen bestimmt, validiert mit bis zu 2.000 Services.",
+              "Seit Oktober 2026 studiere ich im Master Informatik an der TU Dortmund mit Schwerpunkt KI im Software Engineering.",
+            ],
+          },
+          {
+            label: "Heute",
+            heading: "Studium, Wilo und Bytelyn — gleichzeitig",
+            paragraphs: [
+              "Heute verbinde ich drei Welten: den Master an der TU Dortmund, meine Arbeit bei Wilo SE und den Aufbau von Bytelyn Technologies. Ich habe die Microsoft-Azure-Zertifizierung AZ-900 abgeschlossen und bereite mich auf die AZ-104 vor.",
+              "Was mich antreibt, ist dasselbe wie im Oktober 2022: ein klares Ziel und der Wille, jeden Tag ein Stück besser zu werden.",
             ],
           },
         ],
         en: [
           {
-            heading: "The Beginning: Studies and Self-Reliance",
+            label: "Oct 2023",
+            heading: "University and self-reliance",
             paragraphs: [
-              "Since October 2023, I've been studying Computer Science at TU Dortmund. From day one, I knew I had to finance my studies entirely on my own. So I started working at Deutsche Post alongside my lectures — early mornings, in all weather, under time pressure. It wasn't a glamorous start. But it gave me something important: the ability to take responsibility, to be reliable, and to keep going even when things get uncomfortable.",
-              "By my third semester I realized that while university gives me solid theoretical foundations, the practical depth I was aiming for had to be built by myself. So I started learning independently — online courses, YouTube, documentation, books. And most importantly: building real projects.",
+              "In October 2023 I started studying computer science at TU Dortmund. From day one it was clear: I would finance my studies entirely on my own. So I worked at Deutsche Post alongside my lectures — early mornings, in all weather, under time pressure. Not a glamorous start, but it taught me to take responsibility, to be reliable and to keep going when things get uncomfortable.",
+              "By my third semester I realized that university gives me solid foundations, but the practical depth I wanted I had to build myself. So I learned independently — online courses, documentation, books — and above all, I started building my own projects.",
             ],
           },
           {
-            heading: "Projects: Learning by Actually Building",
+            label: "Projects",
+            heading: "Learning by actually building",
             paragraphs: [
-              "My most significant self-driven project was a complete full-stack web application — a restaurant platform with React, Spring Boot, MongoDB, Stripe payment integration, and an AI integration for automatic calorie calculation. Not because anyone asked me to, but because I always want to apply every new technology stack I learn in a real, working product.",
-              "After that came a two-month full-time internship at TU Dortmund, where I worked with a team to build two complete games: Blokus and Schiebe-Poker — with Kotlin, BGW framework, online multiplayer, and AI opponents. We went through the complete software development lifecycle — from UML diagrams through implementation to tests, documentation, and code reviews.",
+              "My first big project was Flavorhaus, a complete restaurant platform with React, Spring Boot, MongoDB, Stripe payments and an AI that calculates calories based on portion size. Every new technology I learn, I want to use right away in a real, working product.",
+              "In the TU Dortmund software internship I built two complete games in a team — Blokus and Schiebe-Poker — with Kotlin, online multiplayer and AI opponents, across the full lifecycle from UML to code review. Later came LifeDash, my biggest own project so far: FastAPI, PostgreSQL and Angular, AI features via the Anthropic API, more than 200 automated tests and a CI/CD pipeline all the way to the Azure cloud.",
             ],
           },
           {
-            heading: "Wilo SE: Real Responsibility in a Global Company",
+            label: "Mar 2026",
+            heading: "Wilo SE: real responsibility in a global company",
             paragraphs: [
-              "Since March 2026, I've been working as a working student at Wilo SE in Software Product Architecture & Platform Management. From my very first month, I took on real, company-wide responsibility. I develop JavaScript scripts for the Siemens Polarion ALM system — used daily by hundreds of engineers — working with Lucene, Velocity, and SQL internally. I build automation solutions deployed directly across the entire company.",
-              "Colleagues come to me directly with their requirements, and I build solutions that run live in production. I also integrate AI solutions into existing workflows and build interactive dashboards with REST API connections. Our team is fully international — working daily with colleagues from the Americas, Europe, the Middle East, and China.",
+              "Since March 2026 I've been a working student at Wilo SE in Software Product Architecture & Platform Management. I build automations and dashboards for the Siemens Polarion ALM system used by engineering teams across the company, integrate AI features and an AI agent into internal processes and build REST API integrations with SQL.",
+              "Colleagues come to me directly with their requirements, and my solutions then run in production. Our team is international — we work every day with colleagues inside and outside Germany.",
             ],
           },
           {
-            heading: "Bachelor's Degree, LifeDash and the Next Step",
+            label: "2026",
+            heading: "My own company at 22: Bytelyn Technologies",
             paragraphs: [
-              "In September 2026, I completed my Bachelor's degree within the standard program duration, with a thesis on graph-based algorithms for determining deployment order in microservice architectures. Since October 2026, I've been pursuing my Master's in Computer Science at TU Dortmund.",
-              "Along the way I kept building and learning: LifeDash is my biggest self-driven project so far — a personal life dashboard with FastAPI, PostgreSQL and Angular, AI features powered by the Anthropic API, and a complete CI/CD pipeline with GitHub Actions, Docker and Azure Container Apps. On top of that come DevOps projects with security scanning, automated releases and infrastructure as code.",
-              "I've completed the Microsoft Azure AZ-900 certification and am preparing for the AZ-104. My next step was my own: in 2026 I founded Bytelyn Technologies, a small startup that gives restaurants, cafés and barbershops website, online ordering, reservations and AI from a single source. Everything I learned at university, at work and in my own projects comes together there.",
+              "At 22 I founded my own officially registered IT business in Germany: Bytelyn Technologies. The idea came from what I saw everywhere — restaurants, cafés and barbershops stuck between expensive agencies, complicated website builders and delivery platforms with high commissions.",
+              "We build their website, online ordering, reservations, digital loyalty card and AI assistant from a single source, set everything up and look after it personally in German, English and Arabic. As founder & CEO I'm responsible for the business model, product and engineering, and I run the client conversations myself. Flavorhaus and the barbershop system are already two live demos that I developed and deployed myself.",
+            ],
+          },
+          {
+            label: "Sep 2026",
+            heading: "Bachelor's within the standard duration — and straight on",
+            paragraphs: [
+              "In September 2026 I completed my bachelor's in computer science at TU Dortmund within the standard duration — in 6 semesters, alongside work, my own projects and founding a company. In my thesis I developed and evaluated a graph-based algorithm that automatically determines the deployment order in microservice architectures, validated with up to 2,000 services.",
+              "Since October 2026 I've been doing my master's in computer science at TU Dortmund, focusing on AI in software engineering.",
+            ],
+          },
+          {
+            label: "Today",
+            heading: "University, Wilo and Bytelyn — at the same time",
+            paragraphs: [
+              "Today I combine three worlds: my master's at TU Dortmund, my work at Wilo SE and building Bytelyn Technologies. I've completed the Microsoft Azure AZ-900 certification and am preparing for the AZ-104.",
+              "What drives me is the same as in October 2022: a clear goal and the will to get a little better every day.",
             ],
           },
         ],
       },
       closing: {
-        de: "Ich komme nicht mit einem perfekten Lebenslauf. Ich komme mit echter Motivation, bewiesener Eigeninitiative und dem unerschütterlichen Willen, jeden Tag besser zu werden als gestern.",
+        de: "Ich komme nicht mit einem perfekten Lebenslauf. Ich komme mit echter Motivation, bewiesener Eigeninitiative und dem Willen, jeden Tag besser zu werden als gestern.",
         en: "I don't come with a perfect résumé. I come with genuine motivation, proven self-initiative, and an unshakeable drive to be better every single day.",
       },
     },

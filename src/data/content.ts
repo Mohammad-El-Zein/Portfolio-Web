@@ -4,7 +4,7 @@ export type Localized<T> = { de: T; en: T };
 
 export const personal = {
   name: "Mohammad El Zein",
-  email: "mhmdzein70781311@gmail.com",
+  email: "mohammad@bytelyntech.com",
   github: "https://github.com/Mohammad-El-Zein",
   linkedin: "https://www.linkedin.com/in/mohammad-el-zein1",
   role: "Software Engineer · Founder & CEO of Bytelyn Technologies",

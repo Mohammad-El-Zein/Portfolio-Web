@@ -68,18 +68,24 @@ export function AboutStoryModal({
                   <p key={`intro-${i}`}>{paragraph}</p>
                 ))}
 
-                {story.sections[lang].map((section) => (
-                  <div key={section.heading}>
-                    <h3 className="mb-2 mt-6 font-semibold text-foreground">{section.heading}</h3>
-                    {section.paragraphs.map((paragraph, i) => (
-                      <p key={i} className="mb-3">
-                        {paragraph}
-                      </p>
-                    ))}
-                  </div>
-                ))}
+                <ol className="relative mt-8 space-y-10 border-l border-border pl-8">
+                  {story.sections[lang].map((section) => (
+                    <li key={section.heading} className="relative">
+                      <span className="absolute -left-[2.45rem] top-1 h-3.5 w-3.5 rounded-full bg-accent ring-4 ring-accent-soft" />
+                      <span className="font-mono-accent inline-block rounded-full bg-accent-soft px-2.5 py-0.5 text-xs text-accent">
+                        {section.label}
+                      </span>
+                      <h3 className="mb-3 mt-2 text-lg font-semibold text-foreground">{section.heading}</h3>
+                      {section.paragraphs.map((paragraph, i) => (
+                        <p key={i} className="mb-3">
+                          {paragraph}
+                        </p>
+                      ))}
+                    </li>
+                  ))}
+                </ol>
 
-                <p className="mt-6 font-medium text-foreground">{story.closing[lang]}</p>
+                <p className="mt-10 border-l-2 border-accent pl-5 text-lg font-medium italic text-foreground">{story.closing[lang]}</p>
               </div>
             </div>
 
