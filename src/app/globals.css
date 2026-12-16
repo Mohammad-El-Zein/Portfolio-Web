@@ -313,6 +313,25 @@ body {
   height: clamp(240px, 30vw, 22rem);
 }
 
+/* ---------- Hero theme ----------
+   The hero (and the transparent navbar above it) always stays dark.
+   Dark mode: inherits the gold palette. Light mode: dark navy with the blue palette. */
+html.dark .hero-theme {
+  --background: #070605;
+}
+
+html:not(.dark) .hero-theme {
+  --background: #060a17;
+  --foreground: #f1f5ff;
+  --surface: rgba(15, 23, 42, 0.72);
+  --surface-muted: rgba(15, 23, 42, 0.4);
+  --border: #1e293b;
+  --accent: #5b8cff;
+  --accent-soft: rgba(91, 140, 255, 0.14);
+  --accent-2: #22d3ee;
+  --muted-foreground: #9aa6c0;
+}
+
 /* ---------- Hero background photo ---------- */
 
 /* Fade the photo into the black hero background (no hard edges). */

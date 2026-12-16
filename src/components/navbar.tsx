@@ -62,7 +62,7 @@ export function Navbar() {
     <header
       className={`fixed inset-x-0 top-0 z-50 transition-[background-color,border-color,backdrop-filter] duration-300 ${
         overHero && !open
-          ? "dark bg-transparent"
+          ? "hero-theme bg-transparent"
           : "border-b border-border bg-background/80 backdrop-blur-md"
       }`}
     >

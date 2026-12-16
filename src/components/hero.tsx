@@ -22,8 +22,8 @@ export function Hero() {
   const lastName = rest.join(" ");
 
   return (
-    // Always dark, solid black: the animated site background only shows on the other sections.
-    <section id="top" className="dark relative isolate overflow-hidden bg-[#070605] text-foreground">
+    // Solid dark background (themed via .hero-theme): the animated site background only shows on the other sections.
+    <section id="top" className="hero-theme relative isolate overflow-hidden bg-background text-foreground">
       {/* Photo covering the right side, fading into black on the left */}
       <motion.div
         aria-hidden
